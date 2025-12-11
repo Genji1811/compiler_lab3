@@ -1,0 +1,76 @@
+# depslib dependency file v1.0
+1764695700 source:c:\users\admin\desktop\complier\lab3\lab3b\incompleted\charcode.c
+	"charcode.h"
+
+1764695700 c:\users\admin\desktop\complier\lab3\lab3b\incompleted\charcode.h
+
+1764695700 source:c:\users\admin\desktop\complier\lab3\lab3b\incompleted\debug.c
+	<stdio.h>
+	"debug.h"
+
+1764695700 c:\users\admin\desktop\complier\lab3\lab3b\incompleted\debug.h
+	"symtab.h"
+
+1764695700 c:\users\admin\desktop\complier\lab3\lab3b\incompleted\symtab.h
+	"token.h"
+
+1764695700 c:\users\admin\desktop\complier\lab3\lab3b\incompleted\token.h
+
+1764695700 source:c:\users\admin\desktop\complier\lab3\lab3b\incompleted\error.c
+	<stdio.h>
+	<stdlib.h>
+	"error.h"
+
+1764695700 c:\users\admin\desktop\complier\lab3\lab3b\incompleted\error.h
+	"token.h"
+
+1764695700 source:c:\users\admin\desktop\complier\lab3\lab3b\incompleted\main.c
+	<stdio.h>
+	<stdlib.h>
+	"reader.h"
+	"parser.h"
+
+1764695700 c:\users\admin\desktop\complier\lab3\lab3b\incompleted\reader.h
+
+1764695700 c:\users\admin\desktop\complier\lab3\lab3b\incompleted\parser.h
+	"token.h"
+	"symtab.h"
+
+1765424004 source:c:\users\admin\desktop\complier\lab3\lab3b\incompleted\parser.c
+	<stdio.h>
+	<stdlib.h>
+	"reader.h"
+	"scanner.h"
+	"parser.h"
+	"error.h"
+	"debug.h"
+
+1764695700 c:\users\admin\desktop\complier\lab3\lab3b\incompleted\scanner.h
+	"token.h"
+
+1764695700 source:c:\users\admin\desktop\complier\lab3\lab3b\incompleted\reader.c
+	<stdio.h>
+	"reader.h"
+
+1764695700 source:c:\users\admin\desktop\complier\lab3\lab3b\incompleted\scanner.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	"reader.h"
+	"charcode.h"
+	"token.h"
+	"error.h"
+	"scanner.h"
+
+1765424004 source:c:\users\admin\desktop\complier\lab3\lab3b\incompleted\symtab.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"symtab.h"
+	"error.h"
+
+1764695700 source:c:\users\admin\desktop\complier\lab3\lab3b\incompleted\token.c
+	<stdlib.h>
+	<ctype.h>
+	"token.h"
+
